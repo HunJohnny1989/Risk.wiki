@@ -1,3 +1,9 @@
+# Részletes ütemterv
+Február 27 | Március 6 | Március 13 | Március 27  | Április 24 | Május 15
+------------ | ------------- | ------------- | ------------- | ------------- | -------------
+**Témajavaslat** | **Követelmények leírása, részletes specifikáció** | **Tervezés** | **Megvalósítás** | **Tesztelés** | **Teljes részletességi programterv**
+RISK | Funkcionális és nem funkcionális követelmények, NetBeans telepítés, Github repo + clone, Ütemezés, Játékszabályok, Hálózattal kapcsolatos kutatás, Projektindító | Statikus modell, Dinamikus modell, Használati esetek diagramja, Enterprise Architect telepítése, Architektúra kitalálása + ki melyik réteggel foglalkozik (Model, View, Controller), Képernyőterv | Prototípus: látszólag magában hordozza a program szükséges funkcionális elemeit | Verifikáció, Validáció, Egységteszt, Fekete + Fehér doboz tesztelés, Automatikus tesztelés, JUnit | Végleges dokumentáció, Komplex osztályleírás, Osztálydiagram 
+
 # Dokumentáció
 ## Szerepkörök
 * Felhasználó
