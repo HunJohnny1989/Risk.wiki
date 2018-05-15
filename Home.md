@@ -94,3 +94,31 @@ RISK | Funkcionális és nem funkcionális követelmények, NetBeans telepítés
 ### Tesztesetek felsorolása
 
 ## Felhasználói dokumentáció
+### A futtatáshoz ajánlott hardver-, szoftver konfiguráció
+
+Operációs rendszer: Windows 7/ Windows 10 / Ubuntu 
+Egyéb: Java 8
+
+### Telepítés lépései: hogyan kerül a Githubról a célgépre a program, hogyan kell elindítani
+
+Kód letöltése:
+ZIP letöltése
+https://github.com/HunJohnny1989/Risk klónozása (terminál futtatása + git clone ..)
+
+Terminálban a Risk mappában elvégzendő műveletek:
+* kód fordítása a javac paranccsal
+* kód futtatása a java paranccsal
+Illetve használhatjuk valamenyik kedvelt IDE-t is, ekkor nyissuk meg a Risk projektet és futtassuk.
+
+###A program használata
+Program indítása után várni kell, amíg a képernyő betöltődik.
+A bal felső sarokban a soron következő játékos nevét, színét, illetve az adott fázist látjuk.
+Első lépés a hadosztályok elhelyezése.
+Ekkor kattintsunk arra a területre, amelyre hadosztályokat szeretnénk elhelyezni, majd a felugró ablakon állítsuk be, hány hadosztállyal szeretnénk növelni az adott területen levőket.
+Ezt addig folytatjuk, amíg el nem fogynak az elhelyezésre kapott hadosztályaink (9 db).
+
+Miután minden játékos végzett az elhelyezéssel, a második fázis a támadás.
+Jelöljük ki azt a területünket, ahonnan támadást szeretnénk indítani.
+Ekkor a szomszédos támadható területeket kijelöli a program, nekünk csak ki kell választani kattintással, majd a felugró ablakon meg kell adnunk, hány hadosztállyal indítunk támadást.
+Amennyiben megnyerjük a támadást, az ismét felugró ablakon az áthelyezendő hadosztályok számát adhatjuk meg.
+Támadás befejezéséhez kattintsunk a jobb felső sarokban található gombra.
