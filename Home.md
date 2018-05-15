@@ -45,6 +45,8 @@ RISK | Funkcionális és nem funkcionális követelmények, NetBeans telepítés
 ![Hadosztályok elhelyezése](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/vegso_megvalositas_kinezete_had_elh.png)
 ### Támadás
 ![Támadás](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/vegso_megvalositas_kinezete_had_tamadas.png)
+### Elfoglalt kontinens
+![Elfoglalt kontinens](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/vegso_megvalositas_kinezete_elfoglalt_k.png)
 
 ## Osztálydiagramok
 ### Controller réteg
