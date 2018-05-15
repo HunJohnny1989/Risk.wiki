@@ -39,6 +39,12 @@ RISK | Funkcionális és nem funkcionális követelmények, NetBeans telepítés
 ![Átcsoportosítás](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/kepernyoterv_atcsoportositas.png)
 
 ## Végső megvalósítás kinézete
+### KezdőKépernyő
+![Kezdőképernyő](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/vegso_megvalositas_kinezete.png)
+### Hadosztályok elhelyezése
+![Hadosztályok elhelyezése](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/vegso_megvalositas_kinezete_had_elh.png)
+### Támadás
+![Támadás](https://github.com/HunJohnny1989/Risk/blob/master/EA_images/vegso_megvalositas_kinezete_had_tamadas.png)
 
 ## Osztálydiagramok
 ### Controller réteg
