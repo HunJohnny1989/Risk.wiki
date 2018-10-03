@@ -127,3 +127,12 @@ Jelöljük ki azt a területünket, ahonnan támadást szeretnénk indítani.
 Ekkor a szomszédos támadható területeket kijelöli a program, nekünk csak ki kell választani kattintással, majd a felugró ablakon meg kell adnunk, hány hadosztállyal indítunk támadást.
 Amennyiben megnyerjük a támadást, az ismét felugró ablakon az áthelyezendő hadosztályok számát adhatjuk meg.
 Támadás befejezéséhez kattintsunk a jobb felső sarokban található gombra.
+
+
+***
+
+# Második félév - Részletes ütemterv
+Október 18 | Október 25 | November 8 | November 29 | December 13 
+------------ | ------------- | ------------- | ------------- | ------------- 
+**Továbbfejlesztési tervek véglegesítése** | **Eredeti verzió kijavítása** | **Továbbfejlesztések megvalósítása** | **Továbbfejlesztések tesztelése** | **Dokumentáció befejezése**
+Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | Funkcionális követelmények ellenőrzése, kimaradt funkciók befejezése, hálózattal kapcsolatos kutatás | Model, View, Controller hálózattal való megvalósítása | Verifikáció, Validáció | Végleges dokumentáció befejezése, osztálydiagram frissítése, játék bemutatása
