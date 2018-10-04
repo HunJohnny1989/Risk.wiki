@@ -136,3 +136,7 @@ Október 18 | Október 25 | November 8 | November 29 | December 13
 ------------ | ------------- | ------------- | ------------- | ------------- 
 **Továbbfejlesztési tervek véglegesítése** | **Eredeti verzió kijavítása** | **Továbbfejlesztések megvalósítása** | **Továbbfejlesztések tesztelése** | **Dokumentáció befejezése**
 Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | Funkcionális követelmények ellenőrzése, kimaradt funkciók befejezése, hálózattal kapcsolatos kutatás | Model, View, Controller hálózattal való megvalósítása | Verifikáció, Validáció | Végleges dokumentáció befejezése, osztálydiagram frissítése, játék bemutatása
+
+![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/feladatkiosztas.png)
+
+![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/tovabbfejlesztesi_terv.png)
