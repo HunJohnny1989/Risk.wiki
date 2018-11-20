@@ -154,3 +154,7 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
     * Test Packages : Tesztfájlokat tartalmazó mappa
         * model
 
+## Szekvencia diagramok
+### Szerver-Kliens kapcsolódás
+![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/ServerClientConnect.png)
+
