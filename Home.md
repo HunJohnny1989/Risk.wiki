@@ -140,3 +140,17 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
 ![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/feladatkiosztas.png)
 
 ![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/tovabbfejlesztesi_terv.png)
+
+## Könyvtárstruktúrában lévő mappák funkciójának bemutatása
+* Risk
+    * Source Packages : Forráskódokat tartalmazó mappa
+        * .idea
+        * controller : A program vezérléséért felelős kódfájlok gyűjteménye
+        * model : A program modelrétegét alkotó objektumok forráskódjai
+        * model.dto
+        * network : : A program hálózati rétegéhez kapcsolódó forráskódok
+        * network.converter
+        * view : A program felhasználói felületét képező elemek forráskódjai
+    * Test Packages : Tesztfájlokat tartalmazó mappa
+        * model
+
