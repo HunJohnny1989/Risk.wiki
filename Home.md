@@ -155,10 +155,13 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
         * model
 
 ## Szekvencia diagramok
+
 * Szerver-Kliens kapcsolódás
+
 ![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/ServerClientConnect.png)
 
 * Terület támadása
+
 ![](https://github.com/HunJohnny1989/Risk/blob/master/doc_images/AttackTerritory.png)
 
 ## Tesztelés
@@ -169,8 +172,8 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
 
 ### A futtatáshoz ajánlott hardver-, szoftver konfiguráció
 
-Operációs rendszer: Windows 7/ Windows 10
-NetBeans, Java 8
+* Operációs rendszer: Windows 7/ Windows 10
+* NetBeans, Java 8
 
 ### Telepítés lépései: hogyan kerül a Githubról a célgépre a program, hogyan kell elindítani
 ### A program használata
