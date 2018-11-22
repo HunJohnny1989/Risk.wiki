@@ -167,9 +167,9 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
 ## Tesztelés
 ### Tesztesetek felsorolása
 #### model réteg tesztelése
-* testIsPlayerDead: $Model.isPlayerDead(Player): boolean$ tesztelése, amivel eldöntjük hogy egy konkrét játékos játékban van-e.
-* testParseContinent: $Continent.parseContinent(continentName: String): Continent$ tesztelése: megfelelően töltjük-e be a kontinenseket a szövegfájlból.
-* testHasOccupiedContinents: $Player.hasOccupiedContinents(Continent... continents): boolean$ tesztelése, amivel eldöntjük hogy egy konkrét játékos elfoglalta-e az összes felsorolt kontinenst. Ezt a feladatkártyák teljesítésének ellenőrzéséhez használjuk.
+* testIsPlayerDead: 'Model.isPlayerDead(Player): boolean' tesztelése, amivel eldöntjük hogy egy konkrét játékos játékban van-e.
+* testParseContinent: 'Continent.parseContinent(continentName: String): Continent' tesztelése: megfelelően töltjük-e be a kontinenseket a szövegfájlból.
+* testHasOccupiedContinents: 'Player.hasOccupiedContinents(Continent... continents): boolean' tesztelése, amivel eldöntjük hogy egy konkrét játékos elfoglalta-e az összes felsorolt kontinenst. Ezt a feladatkártyák teljesítésének ellenőrzéséhez használjuk.
 
 ## Felhasználói dokumentáció
 
