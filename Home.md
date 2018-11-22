@@ -171,6 +171,17 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
 * testParseContinent: 'Continent.parseContinent(continentName: String): Continent' tesztelése: megfelelően töltjük-e be a kontinenseket a szövegfájlból.
 * testHasOccupiedContinents: 'Player.hasOccupiedContinents(Continent... continents): boolean' tesztelése, amivel eldöntjük hogy egy konkrét játékos elfoglalta-e az összes felsorolt kontinenst. Ezt a feladatkártyák teljesítésének ellenőrzéséhez használjuk.
 
+#### Fekete doboz tesztelés
+------------ | ------------- | ------------- 
+**Feladat** | **Elvárt kimenet** | **Sikeres**
+Risk.jar-t elindítva a Create gombra kattintás | Szerver elindult | Igen
+Risk.jar-t elindítva a Connect gombra kattintás | Szerverhez kapcsolódás | Igen
+Megadott számú játékossal kapcsolódás | Megjelenik a játék felülete | Igen
+Ablak bezárás megerősítése | Kliens és az ablak bezáródik | Igen
+Területre kattintás, abban a fázisban, amikor másik játékoson a sor | Nem történik semmi | Igen
+Területre kattintás, abban a fázisban, amikor a játékoson a sor | Felugró ablak a letehető hadosztályokkal | Igen
+Másik területre kattintás | Terület támadása | Igen
+
 ## Felhasználói dokumentáció kiegészítése
 
 ### A futtatáshoz ajánlott hardver-, szoftver konfiguráció
