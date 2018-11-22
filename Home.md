@@ -171,12 +171,27 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
 * testParseContinent: 'Continent.parseContinent(continentName: String): Continent' tesztelése: megfelelően töltjük-e be a kontinenseket a szövegfájlból.
 * testHasOccupiedContinents: 'Player.hasOccupiedContinents(Continent... continents): boolean' tesztelése, amivel eldöntjük hogy egy konkrét játékos elfoglalta-e az összes felsorolt kontinenst. Ezt a feladatkártyák teljesítésének ellenőrzéséhez használjuk.
 
-## Felhasználói dokumentáció
+## Felhasználói dokumentáció kiegészítése
 
 ### A futtatáshoz ajánlott hardver-, szoftver konfiguráció
 
 * Operációs rendszer: Windows 7/ Windows 10
-* NetBeans, Java 8
+* NetBeans, Java 8, Git
 
 ### Telepítés lépései: hogyan kerül a Githubról a célgépre a program, hogyan kell elindítani
+* NetBeans megfelelő verziójának telepítése
+* https://github.com/HunJohnny1989/Risk/ oldalon jobb oldalon található Clone ikonra kattintva másoljuk ki az ott látható linket
+* Parancssorban: git clone <link>
+* Nyissuk meg a NetBeanst
+* Importáljuk be a Risk NetBeans projektjét a letöltött mappából
+* Run > Build project
+* A NetBeans consoljából másoljuk ki a megadott parancsot
+* Parancssorban futtassuk a parancsot
+
 ### A program használata
+* A Risk.jar fájlt megnyitva a csúszkán válasszuk ki, hogy hány játékossal szeretnénk játszani, majd kattintsunk a Create gombra
+* A Risk.jar fájlt újra futtassuk és egy nevet megadva a Connect gombbal kapcsolódjunk a játékhoz
+* Megfelelő számú játékos kapcsolódása után a képernyőn megjelenik a játék felülete, illetve egy Chat ablak, ahol a többi játékossal kommunikálhatunk
+* A játékfelület felső részén látjuk, hogy ki a következő játékos, milyen színnel rendelkezik a saját felhasználó, melyik fázisban található a játék
+* A játékszabályoknak megfelelően folytathatjuk a játékot, amíg be nem zárjuk az ablakot, vagy véget nem ér a játék
+
