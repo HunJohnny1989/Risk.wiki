@@ -172,8 +172,8 @@ Fejlesztések elkezdése, rétegek átrendezése, hálózati előkészületek | 
 * testHasOccupiedContinents: 'Player.hasOccupiedContinents(Continent... continents): boolean' tesztelése, amivel eldöntjük hogy egy konkrét játékos elfoglalta-e az összes felsorolt kontinenst. Ezt a feladatkártyák teljesítésének ellenőrzéséhez használjuk.
 
 #### Fekete doboz tesztelés
------------- | ------------- | ------------- 
 **Feladat** | **Elvárt kimenet** | **Sikeres**
+------------ | ------------- | ------------- 
 Risk.jar-t elindítva a Create gombra kattintás | Szerver elindult | Igen
 Risk.jar-t elindítva a Connect gombra kattintás | Szerverhez kapcsolódás | Igen
 Megadott számú játékossal kapcsolódás | Megjelenik a játék felülete | Igen
